@@ -8,7 +8,7 @@ breaking change bumps the minor across the editor, the engine and every
 package together, so a package with no changes of its own is still released
 alongside one that has them.
 
-## Unreleased
+## 0.50.0
 
 ### Added
 - **The speaker.** The T-Deck and T-Deck Plus boot scenes set up the
@@ -21,6 +21,8 @@ alongside one that has them.
   **Update** on its platform.
 
 ### Changed
+- `minEngine` 0.50.0: uses what is new in engine 0.50.0, so an older editor keeps
+  this package's previous version.
 - Requires deki-audio and deki-i2s, for the speaker.
 
 ## 0.40.0

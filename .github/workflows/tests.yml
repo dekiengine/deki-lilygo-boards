@@ -21,3 +21,5 @@ jobs:
     uses: dekiengine/deki-editor/.github/workflows/package-tests.yml@master
     with:
       package: deki-lilygo-boards
+      # A new project's firmware for each board, with this commit in it.
+      boards: lilygo_t_deck lilygo_t_deck_plus lilygo_t_display_s3_amoled
